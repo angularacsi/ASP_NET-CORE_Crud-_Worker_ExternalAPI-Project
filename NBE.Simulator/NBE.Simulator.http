@@ -1,0 +1,11 @@
+@NBE.Simulator_HostAddress = http://localhost:5195
+
+GET {{NBE.Simulator_HostAddress}}/openapi/v1.json
+Accept: application/json
+
+###
+
+GET {{NBE.Simulator_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

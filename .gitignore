@@ -1,0 +1,13 @@
+# .NET build output
+**/bin/
+**/obj/
+**/TestResults/
+
+# IDE files
+.vs/
+**/*.user
+**/*.suo
+
+# Local application settings may contain credentials
+**/appsettings.json
+**/appsettings.Development.json
